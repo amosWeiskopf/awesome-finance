@@ -114,6 +114,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
 - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
+- [FranchisorMap](https://franchisormap.com/studies) - Open CC BY 4.0 dataset and no-auth Remote MCP server covering 1,989 US franchise FDDs, 35,217 SBA 7(a)/504 loans across 1,751 banks, and 726 Item 8 supply-chain disclosures ([Zenodo DOI](https://doi.org/10.5281/zenodo.25311210)).
 
 ## Modeling, Analytics & Tools
 
